@@ -1,2 +1,4 @@
 # ict-week-lab
-ict lab assignment
+About me
+I am javairia 
+Student of Bs Cyber Security 
